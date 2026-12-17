@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+backend/.env
+backend/.env.local
+frontend/.env
+frontend/.env.local
+
+# Expo & React Native
+.expo/
+frontend/.expo/
+.expo-shared/
+web-build/
+dist/
+build/
+backend/dist/
+frontend/dist/
+frontend/web-build/
+
+# Keystores & Signing Certificates
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Logs & OS artifacts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+.DS_Store
+Thumbs.db
+backend/uploads/products/*
+!backend/uploads/products/.gitkeep
+backend/uploads/avatars/*
+!backend/uploads/avatars/.gitkeep
